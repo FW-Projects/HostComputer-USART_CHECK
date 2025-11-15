@@ -1,0 +1,23 @@
+[project_search_path]: ./
+[map_search_path]: ./
+[project_file_path]: .//AT32F421_IAP.uvprojx
+[ map_file_path]: .//listings/AT32F421_IAP.map
+[parse_keil_map start]: 
+[Found keyword]: ----------Execution Region----------
+[name]:  ER_IROM1 
+[Exec base]: 0x8000000
+[Size]: 0x129c
+[Max]: 0x4000
+[Found keyword]: ----------Execution Region----------
+[name]:  RW_IRAM1 
+[Exec base]: 0x20000000
+[Size]: 0x1040
+[Max]: 0x4000
+[parse_keil_map over printf bar]: 
+  RW_IRAM1 :0x20000000
+   16.00 KB :|¡ö¡ö¡ö¡ö¡ö_______________|   25.39 % (    4.06 KB /    16.00 KB) [12224 B]
+  ER_IROM1 :0x8000000
+   16.00 KB :|¡ö¡ö¡ö¡ö¡ö_______________|   29.08 % (    4.65 KB /    16.00 KB) [11620 B]
+[export csv]: ./AT32F421_IAP_sort_by_flash.csv
+[export csv]: ./AT32F421_IAP_sort_by_ram.csv
+[export xlsx]: AT32F421_IAP_analysis.xlsx

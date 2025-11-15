@@ -1,0 +1,762 @@
+Dependencies for Project 'AT32F415CCT7_WorkBench', Target 'AT32F415CCT7_WorkBench': (DO NOT MODIFY !)
+CompilerVersion: 6230000::V6.23::ARMCLANG
+F (..\src\main.c)(0x691843EB)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/main.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\inc\at32f415_wk_config.h)(0x690AFE24)
+I (..\..\libraries\cmsis\cm4\device_support\at32f415.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\core_cm4.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\system_at32f415.h)(0x690B1701)
+I (..\..\libraries\drivers\inc\at32f415_def.h)(0x689D860B)
+I (..\inc\at32f415_conf.h)(0x690AFE24)
+I (..\..\libraries\drivers\inc\at32f415_crc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_crm.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_exint.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_flash.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_gpio.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_misc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_pwc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usart.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usb.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_wdt.h)(0x689D860B)
+I (..\inc\wk_crc.h)(0x690AFE24)
+I (..\inc\wk_usart.h)(0x690AFE24)
+I (..\inc\wk_usb_otgfs.h)(0x690AFE24)
+I (..\inc\wk_wdt.h)(0x690AFE24)
+I (..\inc\wk_gpio.h)(0x690AFE24)
+I (..\inc\wk_system.h)(0x69081E7E)
+I (..\inc\iap.h)(0x69081CC2)
+I (..\system\tmt.h)(0x69081CDA)
+I (..\app\key_handle.h)(0x68FF1EF8)
+I (..\drive\key.h)(0x690B2777)
+I (..\app\beep_handle.h)(0x68CE6A80)
+I (..\drive\beep.h)(0x69081CFE)
+I (..\app\FW_Usart_Handle.h)(0x690B22BD)
+I (..\usb_host\usb_conf.h)(0x68904A6E)
+I (..\usb_host\usb_core.h)(0x68904A69)
+I (..\usb_host\usb_std.h)(0x68904A69)
+I (..\usb_host\usbh_core.h)(0x68904A69)
+I (..\usb_host\usbh_int.h)(0x68904A69)
+I (..\usb_host\usbh_user.h)(0x68904A6E)
+I (..\usb_host\usbh_cdc_class.h)(0x6905760B)
+I (..\system\at32f415_board.h)(0x69084204)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perf_counter.h)(0x6882C2E4)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_port_default.h)(0x6882C2E4)
+I (..\..\libraries\cmsis\cm4\core_support\cmsis_compiler.h)(0x689D860B)
+I (..\app\PC_comm_handle.h)(0x69081CFE)
+I (..\drive\at32_Usart.h)(0x690F1AC5)
+F (..\src\at32f415_wk_config.c)(0x690B044E)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/at32f415_wk_config.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\inc\at32f415_wk_config.h)(0x690AFE24)
+I (..\..\libraries\cmsis\cm4\device_support\at32f415.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\core_cm4.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\system_at32f415.h)(0x690B1701)
+I (..\..\libraries\drivers\inc\at32f415_def.h)(0x689D860B)
+I (..\inc\at32f415_conf.h)(0x690AFE24)
+I (..\..\libraries\drivers\inc\at32f415_crc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_crm.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_exint.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_flash.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_gpio.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_misc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_pwc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usart.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usb.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_wdt.h)(0x689D860B)
+F (..\src\at32f415_int.c)(0x690F1A24)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/at32f415_int.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\inc\at32f415_int.h)(0x690AFFCF)
+I (..\..\libraries\cmsis\cm4\device_support\at32f415.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\core_cm4.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\system_at32f415.h)(0x690B1701)
+I (..\..\libraries\drivers\inc\at32f415_def.h)(0x689D860B)
+I (..\inc\at32f415_conf.h)(0x690AFE24)
+I (..\..\libraries\drivers\inc\at32f415_crc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_crm.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_exint.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_flash.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_gpio.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_misc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_pwc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usart.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usb.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_wdt.h)(0x689D860B)
+I (..\inc\wk_system.h)(0x69081E7E)
+I (..\inc\iap.h)(0x69081CC2)
+I (..\system\tmt.h)(0x69081CDA)
+I (..\app\PC_comm_handle.h)(0x69081CFE)
+I (..\drive\at32_Usart.h)(0x690F1AC5)
+I (..\inc\wk_usart.h)(0x690AFE24)
+I (..\inc\at32f415_wk_config.h)(0x690AFE24)
+I (..\app\FW_Usart_Handle.h)(0x690B22BD)
+I (..\app\beep_handle.h)(0x68CE6A80)
+I (..\drive\beep.h)(0x69081CFE)
+F (..\src\wk_system.c)(0x69081E7F)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/wk_system.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\inc\wk_system.h)(0x69081E7E)
+I (..\..\libraries\cmsis\cm4\device_support\at32f415.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\core_cm4.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\system_at32f415.h)(0x690B1701)
+I (..\..\libraries\drivers\inc\at32f415_def.h)(0x689D860B)
+I (..\inc\at32f415_conf.h)(0x690AFE24)
+I (..\..\libraries\drivers\inc\at32f415_crc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_crm.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_exint.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_flash.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_gpio.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_misc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_pwc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usart.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usb.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_wdt.h)(0x689D860B)
+F (..\src\wk_crc.c)(0x690AFE24)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/wk_crc.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\inc\wk_crc.h)(0x690AFE24)
+I (..\inc\at32f415_wk_config.h)(0x690AFE24)
+I (..\..\libraries\cmsis\cm4\device_support\at32f415.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\core_cm4.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\system_at32f415.h)(0x690B1701)
+I (..\..\libraries\drivers\inc\at32f415_def.h)(0x689D860B)
+I (..\inc\at32f415_conf.h)(0x690AFE24)
+I (..\..\libraries\drivers\inc\at32f415_crc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_crm.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_exint.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_flash.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_gpio.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_misc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_pwc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usart.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usb.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_wdt.h)(0x689D860B)
+F (..\src\wk_usart.c)(0x690AFE24)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/wk_usart.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\inc\wk_usart.h)(0x690AFE24)
+I (..\inc\at32f415_wk_config.h)(0x690AFE24)
+I (..\..\libraries\cmsis\cm4\device_support\at32f415.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\core_cm4.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\system_at32f415.h)(0x690B1701)
+I (..\..\libraries\drivers\inc\at32f415_def.h)(0x689D860B)
+I (..\inc\at32f415_conf.h)(0x690AFE24)
+I (..\..\libraries\drivers\inc\at32f415_crc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_crm.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_exint.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_flash.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_gpio.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_misc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_pwc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usart.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usb.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_wdt.h)(0x689D860B)
+F (..\src\wk_usb_otgfs.c)(0x690AFE24)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/wk_usb_otgfs.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\inc\wk_usb_otgfs.h)(0x690AFE24)
+I (..\inc\at32f415_wk_config.h)(0x690AFE24)
+I (..\..\libraries\cmsis\cm4\device_support\at32f415.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\core_cm4.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\system_at32f415.h)(0x690B1701)
+I (..\..\libraries\drivers\inc\at32f415_def.h)(0x689D860B)
+I (..\inc\at32f415_conf.h)(0x690AFE24)
+I (..\..\libraries\drivers\inc\at32f415_crc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_crm.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_exint.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_flash.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_gpio.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_misc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_pwc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usart.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usb.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_wdt.h)(0x689D860B)
+F (..\src\wk_wdt.c)(0x690AFE24)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/wk_wdt.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\inc\wk_wdt.h)(0x690AFE24)
+I (..\inc\at32f415_wk_config.h)(0x690AFE24)
+I (..\..\libraries\cmsis\cm4\device_support\at32f415.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\core_cm4.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\system_at32f415.h)(0x690B1701)
+I (..\..\libraries\drivers\inc\at32f415_def.h)(0x689D860B)
+I (..\inc\at32f415_conf.h)(0x690AFE24)
+I (..\..\libraries\drivers\inc\at32f415_crc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_crm.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_exint.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_flash.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_gpio.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_misc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_pwc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usart.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usb.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_wdt.h)(0x689D860B)
+F (..\src\wk_gpio.c)(0x690B0B18)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/wk_gpio.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\inc\wk_gpio.h)(0x690AFE24)
+I (..\inc\at32f415_wk_config.h)(0x690AFE24)
+I (..\..\libraries\cmsis\cm4\device_support\at32f415.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\core_cm4.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\system_at32f415.h)(0x690B1701)
+I (..\..\libraries\drivers\inc\at32f415_def.h)(0x689D860B)
+I (..\inc\at32f415_conf.h)(0x690AFE24)
+I (..\..\libraries\drivers\inc\at32f415_crc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_crm.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_exint.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_flash.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_gpio.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_misc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_pwc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usart.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usb.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_wdt.h)(0x689D860B)
+F (..\..\libraries\drivers\src\at32f415_crc.c)(0x689D860B)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/at32f415_crc.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\inc\at32f415_conf.h)(0x690AFE24)
+I (..\..\libraries\drivers\inc\at32f415_crc.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\at32f415.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\core_cm4.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\system_at32f415.h)(0x690B1701)
+I (..\..\libraries\drivers\inc\at32f415_def.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_crm.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_exint.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_flash.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_gpio.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_misc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_pwc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usart.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usb.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_wdt.h)(0x689D860B)
+F (..\..\libraries\drivers\src\at32f415_crm.c)(0x689D860B)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/at32f415_crm.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\inc\at32f415_conf.h)(0x690AFE24)
+I (..\..\libraries\drivers\inc\at32f415_crc.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\at32f415.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\core_cm4.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\system_at32f415.h)(0x690B1701)
+I (..\..\libraries\drivers\inc\at32f415_def.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_crm.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_exint.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_flash.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_gpio.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_misc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_pwc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usart.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usb.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_wdt.h)(0x689D860B)
+F (..\..\libraries\drivers\src\at32f415_exint.c)(0x689D860B)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/at32f415_exint.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\inc\at32f415_conf.h)(0x690AFE24)
+I (..\..\libraries\drivers\inc\at32f415_crc.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\at32f415.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\core_cm4.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\system_at32f415.h)(0x690B1701)
+I (..\..\libraries\drivers\inc\at32f415_def.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_crm.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_exint.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_flash.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_gpio.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_misc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_pwc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usart.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usb.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_wdt.h)(0x689D860B)
+F (..\..\libraries\drivers\src\at32f415_flash.c)(0x689D860B)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/at32f415_flash.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\inc\at32f415_conf.h)(0x690AFE24)
+I (..\..\libraries\drivers\inc\at32f415_crc.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\at32f415.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\core_cm4.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\system_at32f415.h)(0x690B1701)
+I (..\..\libraries\drivers\inc\at32f415_def.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_crm.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_exint.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_flash.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_gpio.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_misc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_pwc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usart.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usb.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_wdt.h)(0x689D860B)
+F (..\..\libraries\drivers\src\at32f415_gpio.c)(0x689D860B)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/at32f415_gpio.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\inc\at32f415_conf.h)(0x690AFE24)
+I (..\..\libraries\drivers\inc\at32f415_crc.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\at32f415.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\core_cm4.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\system_at32f415.h)(0x690B1701)
+I (..\..\libraries\drivers\inc\at32f415_def.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_crm.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_exint.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_flash.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_gpio.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_misc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_pwc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usart.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usb.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_wdt.h)(0x689D860B)
+F (..\..\libraries\drivers\src\at32f415_misc.c)(0x689D860B)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/at32f415_misc.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\inc\at32f415_conf.h)(0x690AFE24)
+I (..\..\libraries\drivers\inc\at32f415_crc.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\at32f415.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\core_cm4.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\system_at32f415.h)(0x690B1701)
+I (..\..\libraries\drivers\inc\at32f415_def.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_crm.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_exint.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_flash.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_gpio.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_misc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_pwc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usart.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usb.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_wdt.h)(0x689D860B)
+F (..\..\libraries\drivers\src\at32f415_pwc.c)(0x689D860B)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/at32f415_pwc.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\inc\at32f415_conf.h)(0x690AFE24)
+I (..\..\libraries\drivers\inc\at32f415_crc.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\at32f415.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\core_cm4.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\system_at32f415.h)(0x690B1701)
+I (..\..\libraries\drivers\inc\at32f415_def.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_crm.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_exint.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_flash.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_gpio.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_misc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_pwc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usart.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usb.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_wdt.h)(0x689D860B)
+F (..\..\libraries\drivers\src\at32f415_usart.c)(0x689D860B)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/at32f415_usart.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\inc\at32f415_conf.h)(0x690AFE24)
+I (..\..\libraries\drivers\inc\at32f415_crc.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\at32f415.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\core_cm4.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\system_at32f415.h)(0x690B1701)
+I (..\..\libraries\drivers\inc\at32f415_def.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_crm.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_exint.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_flash.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_gpio.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_misc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_pwc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usart.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usb.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_wdt.h)(0x689D860B)
+F (..\..\libraries\drivers\src\at32f415_usb.c)(0x689D860B)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/at32f415_usb.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\inc\at32f415_conf.h)(0x690AFE24)
+I (..\..\libraries\drivers\inc\at32f415_crc.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\at32f415.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\core_cm4.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\system_at32f415.h)(0x690B1701)
+I (..\..\libraries\drivers\inc\at32f415_def.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_crm.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_exint.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_flash.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_gpio.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_misc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_pwc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usart.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usb.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_wdt.h)(0x689D860B)
+F (..\..\libraries\drivers\src\at32f415_wdt.c)(0x689D860B)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/at32f415_wdt.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\inc\at32f415_conf.h)(0x690AFE24)
+I (..\..\libraries\drivers\inc\at32f415_crc.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\at32f415.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\core_cm4.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\system_at32f415.h)(0x690B1701)
+I (..\..\libraries\drivers\inc\at32f415_def.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_crm.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_exint.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_flash.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_gpio.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_misc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_pwc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usart.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usb.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_wdt.h)(0x689D860B)
+F (..\..\libraries\cmsis\cm4\device_support\system_at32f415.c)(0x690B172F)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/system_at32f415.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\..\libraries\cmsis\cm4\device_support\at32f415.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\core_cm4.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\system_at32f415.h)(0x690B1701)
+I (..\..\libraries\drivers\inc\at32f415_def.h)(0x689D860B)
+I (..\inc\at32f415_conf.h)(0x690AFE24)
+I (..\..\libraries\drivers\inc\at32f415_crc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_crm.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_exint.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_flash.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_gpio.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_misc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_pwc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usart.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usb.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_wdt.h)(0x689D860B)
+F (.\startup_at32f415.s)(0x690AFE24)(--cpu Cortex-M4 --fpu=SoftVFP -g --pd "__MICROLIB SETA 1" --diag_suppress=A1950W-I.\RTE\CMSIS-View-I.\RTE\_AT32F415CCT7_WorkBench-ID:\keil5.42\ARM\CMSIS-View\1.2.0\EventRecorder\Include-ID:\keil5.42\ARM\CMSIS\6.2.0\CMSIS\Core\Include-ID:\keil5.42\ArteryTek\AT32F415_DFP\2.1.6\Device\Include-ID:\keil5.42\perf_counter-CMSIS-Pack--pd "__UVISION_VERSION SETA 542"--pd "AT32F415CCT7 SETA 1"--pd "_RTE_ SETA 1"--list .\listings\startup_at32f415.lst--xref -o .\objects\startup_at32f415.o--depend .\objects\startup_at32f415.d)
+F (..\app\beep_handle.c)(0x690B1EAB)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/beep_handle.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\app\beep_handle.h)(0x68CE6A80)
+I (..\drive\beep.h)(0x69081CFE)
+I (..\..\libraries\cmsis\cm4\device_support\at32f415.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\core_cm4.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\system_at32f415.h)(0x690B1701)
+I (..\..\libraries\drivers\inc\at32f415_def.h)(0x689D860B)
+I (..\inc\at32f415_conf.h)(0x690AFE24)
+I (..\..\libraries\drivers\inc\at32f415_crc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_crm.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_exint.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_flash.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_gpio.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_misc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_pwc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usart.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usb.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_wdt.h)(0x689D860B)
+I (..\app\FW_Usart_Handle.h)(0x690B22BD)
+F (..\app\FW_Usart_Handle.c)(0x690B22B9)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/fw_usart_handle.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\app\FW_Usart_Handle.h)(0x690B22BD)
+I (..\..\libraries\cmsis\cm4\device_support\at32f415.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\core_cm4.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\system_at32f415.h)(0x690B1701)
+I (..\..\libraries\drivers\inc\at32f415_def.h)(0x689D860B)
+I (..\inc\at32f415_conf.h)(0x690AFE24)
+I (..\..\libraries\drivers\inc\at32f415_crc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_crm.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_exint.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_flash.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_gpio.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_misc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_pwc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usart.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usb.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_wdt.h)(0x689D860B)
+F (..\app\key_handle.c)(0x690B2713)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/key_handle.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\app\key_handle.h)(0x68FF1EF8)
+I (..\drive\key.h)(0x690B2777)
+I (..\..\libraries\cmsis\cm4\device_support\at32f415.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\core_cm4.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\system_at32f415.h)(0x690B1701)
+I (..\..\libraries\drivers\inc\at32f415_def.h)(0x689D860B)
+I (..\inc\at32f415_conf.h)(0x690AFE24)
+I (..\..\libraries\drivers\inc\at32f415_crc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_crm.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_exint.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_flash.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_gpio.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_misc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_pwc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usart.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usb.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_wdt.h)(0x689D860B)
+I (..\app\beep_handle.h)(0x68CE6A80)
+I (..\drive\beep.h)(0x69081CFE)
+I (..\..\libraries\cmsis\cm4\core_support\cmsis_armclang.h)(0x689D860B)
+I (..\app\FW_Usart_Handle.h)(0x690B22BD)
+F (..\app\PC_comm_handle.c)(0x690F1BB4)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/pc_comm_handle.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\app\PC_comm_handle.h)(0x69081CFE)
+I (..\..\libraries\cmsis\cm4\device_support\at32f415.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\core_cm4.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\system_at32f415.h)(0x690B1701)
+I (..\..\libraries\drivers\inc\at32f415_def.h)(0x689D860B)
+I (..\inc\at32f415_conf.h)(0x690AFE24)
+I (..\..\libraries\drivers\inc\at32f415_crc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_crm.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_exint.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_flash.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_gpio.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_misc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_pwc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usart.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usb.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_wdt.h)(0x689D860B)
+I (..\drive\at32_Usart.h)(0x690F1AC5)
+I (..\inc\iap.h)(0x69081CC2)
+I (..\inc\wk_usart.h)(0x690AFE24)
+I (..\inc\at32f415_wk_config.h)(0x690AFE24)
+I (..\app\FW_Usart_Handle.h)(0x690B22BD)
+F (..\drive\beep.c)(0x68EA1F48)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/beep.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\drive\beep.h)(0x69081CFE)
+I (..\..\libraries\cmsis\cm4\device_support\at32f415.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\core_cm4.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\system_at32f415.h)(0x690B1701)
+I (..\..\libraries\drivers\inc\at32f415_def.h)(0x689D860B)
+I (..\inc\at32f415_conf.h)(0x690AFE24)
+I (..\..\libraries\drivers\inc\at32f415_crc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_crm.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_exint.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_flash.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_gpio.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_misc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_pwc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usart.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usb.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_wdt.h)(0x689D860B)
+F (..\drive\key.c)(0x6901AD7B)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/key.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\drive\key.h)(0x690B2777)
+I (..\..\libraries\cmsis\cm4\device_support\at32f415.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\core_cm4.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\system_at32f415.h)(0x690B1701)
+I (..\..\libraries\drivers\inc\at32f415_def.h)(0x689D860B)
+I (..\inc\at32f415_conf.h)(0x690AFE24)
+I (..\..\libraries\drivers\inc\at32f415_crc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_crm.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_exint.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_flash.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_gpio.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_misc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_pwc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usart.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usb.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_wdt.h)(0x689D860B)
+F (..\drive\iap.c)(0x69081F6D)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/iap_1.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\drive\iap.h)(0x69081F85)
+I (..\..\libraries\cmsis\cm4\device_support\at32f415.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\core_cm4.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\system_at32f415.h)(0x690B1701)
+I (..\..\libraries\drivers\inc\at32f415_def.h)(0x689D860B)
+I (..\inc\at32f415_conf.h)(0x690AFE24)
+I (..\..\libraries\drivers\inc\at32f415_crc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_crm.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_exint.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_flash.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_gpio.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_misc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_pwc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usart.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usb.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_wdt.h)(0x689D860B)
+I (..\inc\wk_usart.h)(0x690AFE24)
+I (..\inc\at32f415_wk_config.h)(0x690AFE24)
+F (..\drive\util_queue.c)(0x68CCC474)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/util_queue.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\drive\util_queue.h)(0x68CCC474)
+F (..\drive\at32_Usart.c)(0x690F1AC5)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/at32_usart.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\drive\at32_usart.h)(0x690F1AC5)
+I (..\..\libraries\cmsis\cm4\device_support\at32f415.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\core_cm4.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\system_at32f415.h)(0x690B1701)
+I (..\..\libraries\drivers\inc\at32f415_def.h)(0x689D860B)
+I (..\inc\at32f415_conf.h)(0x690AFE24)
+I (..\..\libraries\drivers\inc\at32f415_crc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_crm.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_exint.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_flash.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_gpio.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_misc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_pwc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usart.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usb.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_wdt.h)(0x689D860B)
+I (..\drive\util_queue.h)(0x68CCC474)
+I (..\drive\userconfig.h)(0x690F1AA7)
+F (..\drive\userconfig.h)(0x690F1AA7)()
+F (..\system\tmt.c)(0x68CCC474)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/tmt.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\system\tmt.h)(0x69081CDA)
+I (..\..\libraries\cmsis\cm4\device_support\at32f415.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\core_cm4.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\system_at32f415.h)(0x690B1701)
+I (..\..\libraries\drivers\inc\at32f415_def.h)(0x689D860B)
+I (..\inc\at32f415_conf.h)(0x690AFE24)
+I (..\..\libraries\drivers\inc\at32f415_crc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_crm.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_exint.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_flash.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_gpio.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_misc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_pwc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usart.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usb.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_wdt.h)(0x689D860B)
+F (..\system\at32f415_board.c)(0x690B1701)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/at32f415_board.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\system\at32f415_board.h)(0x69084204)
+I (..\..\libraries\cmsis\cm4\device_support\at32f415.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\core_cm4.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\system_at32f415.h)(0x690B1701)
+I (..\..\libraries\drivers\inc\at32f415_def.h)(0x689D860B)
+I (..\inc\at32f415_conf.h)(0x690AFE24)
+I (..\..\libraries\drivers\inc\at32f415_crc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_crm.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_exint.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_flash.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_gpio.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_misc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_pwc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usart.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usb.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_wdt.h)(0x689D860B)
+F (..\usb_host\usb_core.c)(0x68904A69)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/usb_core.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\usb_host\usb_core.h)(0x68904A69)
+I (..\usb_host\usb_std.h)(0x68904A69)
+I (..\usb_host\usb_conf.h)(0x68904A6E)
+I (..\..\libraries\drivers\inc\at32f415_usb.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\at32f415.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\core_cm4.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\system_at32f415.h)(0x690B1701)
+I (..\..\libraries\drivers\inc\at32f415_def.h)(0x689D860B)
+I (..\inc\at32f415_conf.h)(0x690AFE24)
+I (..\..\libraries\drivers\inc\at32f415_crc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_crm.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_exint.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_flash.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_gpio.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_misc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_pwc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usart.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_wdt.h)(0x689D860B)
+I (..\usb_host\usbh_core.h)(0x68904A69)
+F (..\usb_host\usbh_cdc_class.c)(0x690B1C6A)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/usbh_cdc_class.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\usb_host\usbh_cdc_class.h)(0x6905760B)
+I (..\usb_host\usbh_core.h)(0x68904A69)
+I (..\usb_host\usb_conf.h)(0x68904A6E)
+I (..\..\libraries\drivers\inc\at32f415_usb.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\at32f415.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\core_cm4.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\system_at32f415.h)(0x690B1701)
+I (..\..\libraries\drivers\inc\at32f415_def.h)(0x689D860B)
+I (..\inc\at32f415_conf.h)(0x690AFE24)
+I (..\..\libraries\drivers\inc\at32f415_crc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_crm.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_exint.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_flash.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_gpio.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_misc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_pwc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usart.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_wdt.h)(0x689D860B)
+I (..\usb_host\usb_std.h)(0x68904A69)
+I (..\usb_host\usbh_ctrl.h)(0x68904A69)
+I (..\app\FW_Usart_Handle.h)(0x690B22BD)
+F (..\usb_host\usbh_core.c)(0x690D462C)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/usbh_core.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\usb_host\usbh_core.h)(0x68904A69)
+I (..\usb_host\usb_conf.h)(0x68904A6E)
+I (..\..\libraries\drivers\inc\at32f415_usb.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\at32f415.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\core_cm4.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\system_at32f415.h)(0x690B1701)
+I (..\..\libraries\drivers\inc\at32f415_def.h)(0x689D860B)
+I (..\inc\at32f415_conf.h)(0x690AFE24)
+I (..\..\libraries\drivers\inc\at32f415_crc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_crm.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_exint.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_flash.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_gpio.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_misc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_pwc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usart.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_wdt.h)(0x689D860B)
+I (..\usb_host\usb_std.h)(0x68904A69)
+I (..\usb_host\usb_core.h)(0x68904A69)
+I (..\usb_host\usbh_ctrl.h)(0x68904A69)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perf_counter.h)(0x6882C2E4)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_port_default.h)(0x6882C2E4)
+I (..\..\libraries\cmsis\cm4\core_support\cmsis_compiler.h)(0x689D860B)
+F (..\usb_host\usbh_ctrl.c)(0x6905ABF6)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/usbh_ctrl.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\usb_host\usbh_ctrl.h)(0x68904A69)
+I (..\usb_host\usb_conf.h)(0x68904A6E)
+I (..\..\libraries\drivers\inc\at32f415_usb.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\at32f415.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\core_cm4.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\system_at32f415.h)(0x690B1701)
+I (..\..\libraries\drivers\inc\at32f415_def.h)(0x689D860B)
+I (..\inc\at32f415_conf.h)(0x690AFE24)
+I (..\..\libraries\drivers\inc\at32f415_crc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_crm.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_exint.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_flash.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_gpio.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_misc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_pwc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usart.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_wdt.h)(0x689D860B)
+I (..\usb_host\usbh_core.h)(0x68904A69)
+I (..\usb_host\usb_std.h)(0x68904A69)
+F (..\usb_host\usbh_int.c)(0x68904A69)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/usbh_int.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\usb_host\usbh_int.h)(0x68904A69)
+I (..\usb_host\usbh_core.h)(0x68904A69)
+I (..\usb_host\usb_conf.h)(0x68904A6E)
+I (..\..\libraries\drivers\inc\at32f415_usb.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\at32f415.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\core_cm4.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\system_at32f415.h)(0x690B1701)
+I (..\..\libraries\drivers\inc\at32f415_def.h)(0x689D860B)
+I (..\inc\at32f415_conf.h)(0x690AFE24)
+I (..\..\libraries\drivers\inc\at32f415_crc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_crm.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_exint.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_flash.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_gpio.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_misc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_pwc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usart.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_wdt.h)(0x689D860B)
+I (..\usb_host\usb_std.h)(0x68904A69)
+I (..\usb_host\usb_core.h)(0x68904A69)
+F (..\usb_host\usbh_user.c)(0x68904A6E)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/usbh_user.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\usb_host\usbh_user.h)(0x68904A6E)
+I (..\usb_host\usbh_core.h)(0x68904A69)
+I (..\usb_host\usb_conf.h)(0x68904A6E)
+I (..\..\libraries\drivers\inc\at32f415_usb.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\at32f415.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\core_cm4.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\system_at32f415.h)(0x690B1701)
+I (..\..\libraries\drivers\inc\at32f415_def.h)(0x689D860B)
+I (..\inc\at32f415_conf.h)(0x690AFE24)
+I (..\..\libraries\drivers\inc\at32f415_crc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_crm.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_exint.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_flash.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_gpio.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_misc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_pwc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usart.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_wdt.h)(0x689D860B)
+I (..\usb_host\usb_std.h)(0x68904A69)
+F (D:/keil5.42/ARM/CMSIS-Compiler/2.1.0/source/armcc/retarget_io.c)(0x6645612C)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/retarget_io.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (RTE\_AT32F415CCT7_WorkBench\RTE_Components.h)(0x690B1651)
+F (D:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Source/EventRecorder.c)(0x6645596A)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/eventrecorder.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (RTE\_AT32F415CCT7_WorkBench\RTE_Components.h)(0x690B1651)
+I (..\..\libraries\cmsis\cm4\device_support\at32f415.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\core_cm4.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\device_support\system_at32f415.h)(0x690B1701)
+I (..\..\libraries\drivers\inc\at32f415_def.h)(0x689D860B)
+I (..\inc\at32f415_conf.h)(0x690AFE24)
+I (..\..\libraries\drivers\inc\at32f415_crc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_crm.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_exint.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_flash.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_gpio.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_misc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_pwc.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usart.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_usb.h)(0x689D860B)
+I (..\..\libraries\drivers\inc\at32f415_wdt.h)(0x689D860B)
+I (D:\keil5.42\ARM\CMSIS-View\1.2.0\EventRecorder\Include\EventRecorder.h)(0x6645596A)
+I (RTE\CMSIS-View\EventRecorderConf.h)(0x6645596A)
+F (RTE/CMSIS-View/EventRecorderConf.h)(0x6645596A)()
+F (D:/keil5.42/perf_counter-CMSIS-Pack/perf_counter.c)(0x6882C2E4)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/perf_counter.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\..\libraries\cmsis\cm4\core_support\cmsis_compiler.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\cmsis_armclang.h)(0x689D860B)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perf_counter.h)(0x6882C2E4)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_port_default.h)(0x6882C2E4)
+F (D:/keil5.42/perf_counter-CMSIS-Pack/perfc_port_default.c)(0x68CE1604)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../../libraries/drivers/inc -I ../../libraries/cmsis/cm4/core_support -I ../../libraries/cmsis/cm4/device_support -I ../inc -I ../app -I ../drive -I ../src -I ../system -I ../usb_host-I./RTE/CMSIS-View-I./RTE/_AT32F415CCT7_WorkBench-ID:/keil5.42/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/keil5.42/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/keil5.42/ArteryTek/AT32F415_DFP/2.1.6/Device/Include-ID:/keil5.42/perf_counter-CMSIS-Pack-D__UVISION_VERSION="542" -DAT32F415CCT7 -D_RTE_ -DAT32F415CCT7 -DUSE_STDPERIPH_DRIVER  -include "D:/keil5.42/perf_counter-CMSIS-Pack/perfc_common.h"-o ./objects/perfc_port_default.o -MMD)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_common.h)(0x6882C2E4)
+I (..\..\libraries\cmsis\cm4\core_support\cmsis_compiler.h)(0x689D860B)
+I (..\..\libraries\cmsis\cm4\core_support\cmsis_armclang.h)(0x689D860B)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perf_counter.h)(0x6882C2E4)
+I (D:\keil5.42\perf_counter-CMSIS-Pack\perfc_port_default.h)(0x6882C2E4)
